@@ -23,11 +23,13 @@
   },
   "overrides": {
     "js-yaml": "3.15.2",
+    "tar": "8.0.2",
+    "ws": "8.23.1",
     "@vercel/frameworks": {
       "smol-toml": "1.9.1"
     },
     "@oclif/core": {
-      "minimatch": "11.0.1"
+      "minimatch": "11.0.8"
     }
   },
   "devDependencies": {
