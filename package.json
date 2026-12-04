@@ -18,7 +18,7 @@
     "@sanity/image-url": "^2.2.0",
     "astro": "^7.4.12",
     "sanity": "^6.23.0",
-    "styled-components": "^6.6.0",
+    "styled-components": "^6.7.0",
     "typescript": "^6.0.3"
   },
   "overrides": {
