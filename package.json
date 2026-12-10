@@ -14,7 +14,7 @@
   "dependencies": {
     "@astrojs/check": "^0.9.12",
     "@portabletext/astro": "^0.2.0",
-    "@sanity/client": "^8.16.0",
+    "@sanity/client": "^8.18.0",
     "@sanity/image-url": "^2.2.0",
     "astro": "^7.4.12",
     "sanity": "^6.23.0",
