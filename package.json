@@ -16,7 +16,7 @@
     "@portabletext/astro": "^0.2.0",
     "@sanity/client": "^8.16.0",
     "@sanity/image-url": "^2.2.0",
-    "astro": "^7.4.12",
+    "astro": "^7.4.14",
     "sanity": "^6.23.0",
     "styled-components": "^6.6.0",
     "typescript": "^6.0.3"
